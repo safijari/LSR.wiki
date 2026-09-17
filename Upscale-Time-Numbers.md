@@ -8,3 +8,11 @@ Steam Deck
 
 res | fsr3 | fsr4 | xess | ours
 800p | 2.5ms | 6ms | 5ms | 3ms
+
+
+
+Steam Machine FSR4:
+
+1080p: ~2ms
+1440p: ~3.5ms
+2160p: ~8.5ms
